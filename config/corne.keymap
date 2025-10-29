@@ -5,7 +5,6 @@
  */
 
 #include <behaviors.dtsi>
-#include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 
 / {
@@ -35,10 +34,10 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp TAB     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp N5         &kp CARET    &bt BT_CLR_ALL  &kp N8    &kp N9     &kp N0        &kp BSPC
-&kp LSHIFT  &kp NUMBER_6  &kp N7        &kp N8        &kp N9        &kp N0         &kp LEFT     &kp DOWN        &kp UP    &kp RIGHT  &kp C_VOL_DN  &kp C_VOLUME_UP
-&kp LCTRL   &kp LALT      &trans        &trans        &trans        &bootloader    &bootloader  &trans          &trans    &trans     &trans        &trans
-                                        &kp LGUI      &trans        &kp SPACE      &kp RET      &trans          &kp RALT
+&kp TAB     &kp NUMBER_1  &kp NUMBER_2       &kp NUMBER_3     &kp NUMBER_4  &kp N5         &kp F1    &kp F2    &kp F3    &kp F4     &kp F5   &kp F6
+&kp LSHIFT  &kp NUMBER_6  &kp N7             &kp N8           &kp N9        &kp N0         &kp LEFT  &kp DOWN  &kp UP    &kp RIGHT  &trans   &bootloader
+&kp LCTRL   &kp LALT      &kp K_VOLUME_DOWN  &kp K_VOLUME_UP  &trans        &bootloader    &kp F7    &kp F8    &kp F9    &kp F10    &kp F11  &kp F12
+                                             &kp LGUI         &trans        &kp SPACE      &kp RET   &trans    &kp RALT
             >;
         };
 
@@ -51,7 +50,7 @@
 
             bindings = <
 &kp TAB    &kp EXCL      &kp AT                &kp HASH               &kp DLLR      &kp PRCNT    &kp CARET  &kp AMPS   &kp ASTRK         &kp LPAR           &kp RPAR       &kp RALT
-&kp LCTRL  &kp RA(APOS)  &kp RA(BACKSLASH)     &kp NUBS               &kp LS(NUBS)  &trans       &kp MINUS  &kp EQUAL  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH  &trans
+&kp LCTRL  &kp RA(APOS)  &kp RA(BACKSLASH)     &kp NUBS               &kp LS(NUBS)  &trans       &kp MINUS  &kp EQUAL  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH  &kp GRAVE
 &kp LSHFT  &trans        &kp RA(LEFT_BRACKET)  &kp RA(RIGHT_BRACKET)  &trans        &trans       &kp UNDER  &kp PLUS   &kp LBRC          &kp RBRC           &kp PIPE       &kp TILDE
                                                &kp LGUI               &kp RALT      &kp SPACE    &kp RET    &trans     &kp RALT
             >;
